@@ -41,10 +41,10 @@
             background: rgba(18, 26, 39, 0.92);
         }
 
-        h1, h2, h3 { color: var(--heading); line-height: 1.25; }
-        h1 { margin: 0 0 8px; font-size: clamp(1.8rem, 5vw, 2.6rem); }
-        h2 { margin: 40px 0 10px; font-size: 1.2rem; }
-        h3 { margin: 24px 0 8px; font-size: 1.02rem; }
+        h1, h2, h3, h4 { color: var(--heading); line-height: 1.25; }
+        h1, section[lang|="zh"] h2 { margin: 0 0 8px; font-size: clamp(1.8rem, 5vw, 2.6rem); }
+        h2, section[lang|="zh"] h3 { margin: 40px 0 10px; font-size: 1.2rem; }
+        h3, section[lang|="zh"] h4 { margin: 24px 0 8px; font-size: 1.02rem; }
         p, ul { margin: 10px 0; }
         ul { padding-left: 22px; }
         li { margin: 4px 0; }
@@ -275,10 +275,10 @@ plugins/
     <hr class="language-divider"/>
 
     <section lang="zh">
-        <h1>插件开发指南</h1>
+        <h2>插件开发指南</h2>
         <p class="meta">API 版本 1</p>
 
-        <h2>插件是什么</h2>
+        <h3>插件是什么</h3>
         <p>rssh 插件就是一个 zip：一份 <code>manifest.json</code> 加一个自包含的
         <code>index.html</code>。rssh 把它装进沙箱 iframe，停靠在终端周围两个区域之一 ——
         <strong>侧栏</strong>（side column）或<strong>横条</strong>（strip bar）。</p>
@@ -286,13 +286,13 @@ plugins/
         拿回 <code>{stdout, stderr, exitCode}</code>。监控面板、服务控制、日志查看器，
         全都由它长出来。</p>
 
-        <h2>包结构</h2>
+        <h3>包结构</h3>
 <pre>my-plugin.zip
 ├── manifest.json     必需，zip 根目录
 ├── index.html        必需，整个 UI
 └── assets/**         可选</pre>
 
-        <h2>manifest.json</h2>
+        <h3>manifest.json</h3>
 <pre>{
   "id": "hello-world",
   "name": "Hello World",
@@ -313,7 +313,7 @@ plugins/
             <tr><td><code>api</code></td><td>必须是 <code>1</code>。</td></tr>
         </table>
 
-        <h2>桥协议（API v1）</h2>
+        <h3>桥协议（API v1）</h3>
         <p>iframe 与 rssh 之间走 <code>postMessage</code>。协议全部内容如下：</p>
         <table>
             <tr><th>方向</th><th>消息</th><th>含义</th></tr>
@@ -365,7 +365,7 @@ function applyTheme(tokens) {  // 跟随 rssh 的明暗主题
        （该类标签页没有 exec 通道，如 telnet/serial）、<code>plugin_exec_timeout</code>、
         <code>plugin_busy</code>。</p>
 
-        <h3>事件</h3>
+        <h4>事件</h4>
         <ul>
             <li><code>hello</code> —— 加载后发一次。<code>theme</code> 携带 rssh 的设计令牌
                 （<code>--bg</code>、<code>--text</code>、<code>--accent</code> 等），按 CSS
@@ -374,13 +374,13 @@ function applyTheme(tokens) {  // 跟随 rssh 的明暗主题
                 进了后台。<strong>不可见时请停止轮询。</strong></li>
         </ul>
 
-        <h3>上报尺寸</h3>
+        <h4>上报尺寸</h4>
         <p>沙箱导致宿主量不到 iframe 内容 —— 只有你自己知道自然尺寸。侧栏插件报高度、
         横条插件报宽度：</p>
 <pre>parent.postMessage({v: 1, id: "s1", cmd: "size",
                     payload: {height: 140}}, "*");</pre>
 
-        <h2>限制</h2>
+        <h3>限制</h3>
         <table>
             <tr><th>项目</th><th>上限</th></tr>
             <tr><td>命令长度</td><td>4 KB</td></tr>
@@ -390,7 +390,7 @@ function applyTheme(tokens) {  // 跟随 rssh 的明暗主题
             <tr><td>zip 包</td><td>10 MB、≤ 500 个文件、拒绝符号链接 / <code>..</code> / 绝对路径</td></tr>
         </table>
 
-        <h2>安全模型</h2>
+        <h3>安全模型</h3>
         <ul>
             <li>iframe 以 <code>sandbox="allow-scripts"</code> 运行 —— 不透明 origin，
                 读不到 rssh 的 DOM 和存储，调不了 Tauri 命令。</li>
@@ -402,7 +402,7 @@ function applyTheme(tokens) {  // 跟随 rssh 的明暗主题
                 <code>echo &gt; ~/.config/my-plugin.json</code> 一次 exec 的事。</li>
         </ul>
 
-        <h2>命令在哪台机器上跑</h2>
+        <h3>命令在哪台机器上跑</h3>
         <table>
             <tr><th>标签页</th><th>exec 执行位置</th></tr>
             <tr><td>SSH</td><td>远端机器，走当前连接</td></tr>
@@ -412,7 +412,7 @@ function applyTheme(tokens) {  // 跟随 rssh 的明暗主题
         <p>插件代码对此零分支：同一个 zip，在 SSH 标签页监控远端 Linux，在本地 shell
         标签页监控你手上的这台机器。</p>
 
-        <h2>案例：rssh-plugin-monitor</h2>
+        <h3>案例：rssh-plugin-monitor</h3>
         <p><a href="https://github.com/rssh-org/rssh-plugin-monitor" target="_blank" rel="noopener">github.com/rssh-org/rssh-plugin-monitor</a>
         是参考实现 —— 两个插件共享一套 SDK：</p>
 <pre>sdk/            共享零依赖库
@@ -440,7 +440,7 @@ plugins/
                 连同 manifest 一起打成 zip。</li>
         </ul>
 
-        <h2>案例：rssh-plugin-mascot</h2>
+        <h3>案例：rssh-plugin-mascot</h3>
         <p><a href="https://github.com/rssh-org/rssh-plugin-mascot" target="_blank" rel="noopener">github.com/rssh-org/rssh-plugin-mascot</a>
         是另一个极端 —— 纯视觉横条插件，从不调用 exec：</p>
         <ul>
@@ -453,7 +453,7 @@ plugins/
                 <code>ResizeObserver</code> 上报实测宽度 —— 段宽随台词呼吸，淡出后收回。</li>
         </ul>
 
-        <h2>打包与安装</h2>
+        <h3>打包与安装</h3>
         <ul>
             <li>构建成单个 <code>index.html</code>（vite-plugin-singlefile，或直接手写）。
                 zip 内不要有跨文件路径依赖。</li>

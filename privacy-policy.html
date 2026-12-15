@@ -40,9 +40,9 @@
             background: rgba(18, 26, 39, 0.92);
         }
 
-        h1, h2 { color: var(--heading); line-height: 1.25; }
-        h1 { margin: 0 0 8px; font-size: clamp(2rem, 6vw, 3.25rem); }
-        h2 { margin: 36px 0 10px; font-size: 1.2rem; }
+        h1, h2, h3 { color: var(--heading); line-height: 1.25; }
+        h1, section[lang|="zh"] h2 { margin: 0 0 8px; font-size: clamp(2rem, 6vw, 3.25rem); }
+        h2, section[lang|="zh"] h3 { margin: 36px 0 10px; font-size: 1.2rem; }
         p, ul { margin: 10px 0; }
         ul { padding-left: 22px; }
         a { color: var(--accent); }
@@ -90,34 +90,34 @@
     <hr class="language-divider"/>
 
     <section lang="zh-CN">
-        <h1>隐私政策</h1>
+        <h2>隐私政策</h2>
         <p class="meta">生效日期：2026 年 7 月 15 日</p>
 
         <p>RSSH 是一款本地优先的 SSH 和 SFTP 客户端。我们不运营 RSSH 账户服务、广告网络、分析服务或跟踪系统。</p>
 
-        <h2>设备上的信息</h2>
+        <h3>设备上的信息</h3>
         <p>RSSH 将你创建或导入的服务器配置、凭据、SSH 密钥、设置、命令片段、终端历史和会话相关数据保存在设备本地。在平台支持的情况下，敏感信息通过系统安全设施或加密本地存储进行保护。</p>
 
-        <h2>网络连接</h2>
+        <h3>网络连接</h3>
         <ul>
             <li>SSH 和 SFTP 流量会直接发送到你配置的服务器。</li>
             <li>启用 AI 功能后，提示词和相关终端上下文会使用你提供的凭据发送到你选择的 AI 服务商或自定义端点，并受对应服务商的隐私政策和保留规则约束。</li>
             <li>启用同步后，加密备份会发送到你配置的 GitHub 仓库或 WebDAV 服务器，并受对应服务的隐私政策约束。</li>
         </ul>
 
-        <h2>数据收集与共享</h2>
+        <h3>数据收集与共享</h3>
         <p>我们不会收集、出售、出租你的个人数据，也不会将其用于广告、分析、画像或跨应用跟踪。只有在你主动建立连接或启用上述可选第三方功能时，RSSH 才会发送相关数据。</p>
 
-        <h2>数据保留与删除</h2>
+        <h3>数据保留与删除</h3>
         <p>本地数据会保留到你主动删除或卸载应用。发送到远程服务器、AI 服务商、GitHub 或 WebDAV 服务的数据由你和相应服务商控制。你可以通过关闭功能或删除配置来停止后续传输。</p>
 
-        <h2>儿童隐私</h2>
+        <h3>儿童隐私</h3>
         <p>RSSH 是面向开发和运维用途的工具，并非面向儿童。我们不会主动收集儿童个人信息。</p>
 
-        <h2>安全</h2>
+        <h3>安全</h3>
         <p>我们采用合理的技术保护措施，但任何存储或传输方式都无法保证绝对安全。你需要负责保护设备、远程服务器、API 密钥和同步账户的访问安全。</p>
 
-        <h2>变更与联系</h2>
+        <h3>变更与联系</h3>
         <p>当 RSSH 功能或法律要求发生变化时，我们可能更新本政策。页面顶部的生效日期表示最新修订时间。如有隐私问题，请前往 <a href="https://github.com/rssh-org/rssh/issues">RSSH Issues</a> 联系我们。</p>
     </section>
 </main>
