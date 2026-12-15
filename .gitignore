@@ -2,6 +2,7 @@
 *.mp3
 *.srt
 *.txt
+!/robots.txt
 /video/*
 !/video/*.mp4
 IMPLEMENTATION_PLAN.md

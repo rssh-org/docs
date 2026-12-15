@@ -1,0 +1,75 @@
+title: RSSH
+url: https://rssh.ofcoder.com
+plugins:
+  - jekyll-seo-tag
+
+# Keep the original Markdown downloads alongside the rendered articles.
+defaults:
+  - scope: {path: "article_*.md"}
+    values:
+      layout: article
+      lang: en
+      locale: en_US
+      image: /og-card.png
+      seo: {type: Article}
+  - scope: {path: "article_*zh.md"}
+    values:
+      lang: zh-Hans
+      locale: zh_CN
+
+  - scope: {path: article_en.md}
+    values:
+      title: Why we built an open-source SSH client
+      description: How RSSH combines an SSH terminal, a shared command-line interface, AI troubleshooting and encrypted sync across desktop and mobile devices.
+      translation: /article_zh.html
+  - scope: {path: article_zh.md}
+    values:
+      title: 为什么做一款开源 SSH 客户端
+      description: 从日常运维出发，介绍 RSSH 如何在桌面和移动端提供 SSH 连接、AI 排障、命令块和加密同步，以及桌面版与命令行如何共用配置。
+      translation: /article_en.html
+  - scope: {path: article_sins_en.md}
+    values:
+      title: Five problems with traditional SSH tools
+      description: How SSH clients handle terminal history, AI troubleshooting, private keys, changing container addresses and the portability of connection profiles.
+      translation: /article_sins_zh.html
+  - scope: {path: article_sins_zh.md}
+    values:
+      title: 传统 SSH 工具的五宗罪
+      description: 从终端输出、AI 排障、私钥保管、容器发现和配置迁移五个场景，分析传统 SSH 工具的设计取舍。
+      translation: /article_sins_en.html
+  - scope: {path: article_arch_en.md}
+    values:
+      title: Building a cross-platform SSH client with Rust and Tauri
+      description: Inside the Rust code behind the RSSH desktop app, CLI and JetBrains integration, with lessons from shipping Tauri on desktop and mobile.
+  - scope: {path: article_painpoints_en.md}
+    values:
+      title: Six everyday SSH workflows
+      description: Find command output, share profiles with the CLI, run a command on multiple hosts and open a shell in a running container with RSSH.
+  - scope: {path: article_ai_zh.md}
+    values:
+      title: 在 SSH 终端里用 AI 排查服务器故障
+      description: 以 CPU 和内存异常为例，介绍 RSSH 的 AI 排障助手如何读取终端输出、提出命令、等待授权并保留审计记录。
+  - scope: {path: article_blocks_zh.md}
+    values:
+      title: 用命令块定位、复制和折叠 SSH 终端输出
+      description: 如何在长日志中找到一条命令的完整输出？看看 RSSH 怎样在本地划分命令块、显示色条，并支持整块复制和折叠。
+  - scope: {path: article_dynamic_discovery_zh.md}
+    values:
+      title: 动态发现 Docker 容器和 Kubernetes Pod
+      description: 在 RSSH 中配置 Docker 或 Kubernetes 发现源，查看运行中的容器和 Pod，直接打开交互式终端，无需为每个容器保存 IP。
+  - scope: {path: article_security_zh.md}
+    values:
+      title: 通过 GitHub 或 WebDAV 加密同步 SSH 配置
+      description: 了解 RSSH 如何选择参与同步的凭据、在本机加密备份，再通过自己的 GitHub 仓库或 WebDAV 服务器同步连接配置。
+  - scope: {path: article_structured_zh.md}
+    values:
+      title: SSH 终端输出如何支持复制、折叠与审计
+      description: 看 RSSH 如何记录命令的起止位置，将连续的终端数据流分成可复制、可折叠的输出，并为 AI 排障提供上下文。
+  - scope: {path: article_vs_zh.md}
+    values:
+      title: 选择 SSH 客户端时值得比较的五个细节
+      description: 从 OpenSSH 主机密钥、命令行共享配置、终端输出、AI 排障和多端同步，比较不同 SSH 客户端的使用方式。
+  - scope: {path: article_workbench_zh.md}
+    values:
+      title: 从 SSH 连接管理到终端工作台
+      description: SSH 连上服务器之后，怎样检索命令输出、复用操作并回看会话？了解 RSSH 终端工作台背后的数据组织方式。

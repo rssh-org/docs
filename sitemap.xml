@@ -1,18 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://rssh.ofcoder.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://rssh.ofcoder.com/privacy-policy.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://rssh.ofcoder.com/plugins.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+  <url><loc>https://rssh.ofcoder.com/</loc></url>
+  <url><loc>https://rssh.ofcoder.com/plugins.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/privacy-policy.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_ai_zh.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_arch_en.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_blocks_zh.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_dynamic_discovery_zh.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_en.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_painpoints_en.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_security_zh.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_sins_en.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_sins_zh.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_structured_zh.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_vs_zh.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_workbench_zh.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/article_zh.html</loc></url>
 </urlset>
