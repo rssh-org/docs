@@ -1501,8 +1501,10 @@
                 <div class="feature rv">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16" stroke-linecap="round" stroke-linejoin="round"/></svg>
                     <div>
-                        <h3>Import <code>~/.ssh/config</code></h3>
-                        <p>Existing hosts and jump hosts appear on first launch.</p>
+                        <h3>Import OpenSSH, Xshell or Tabby profiles</h3>
+                        <p>Use the <a href="https://rssh-org.github.io/migrate/">RSSH migration tool</a> to convert
+                            <code>~/.ssh/config</code>, Xshell sessions or a Tabby config to JSON.
+                            Then choose <strong>Import</strong> in the RSSH connection list.</p>
                     </div>
                 </div>
                 <div class="feature rv">
@@ -1553,9 +1555,23 @@
             <div class="faq-list rv">
                 <details class="faq">
                     <summary>Do I need to install anything on my servers?</summary>
-                    <div class="faq-a"><p>No. RSSH is an ordinary SSH client — every feature is normal
-                        commands over the connection you opened. No daemon, no hooks, no wrappers.
-                        Dynamic discovery reads your local Docker and Kubernetes contexts.</p></div>
+                    <div class="faq-a"><p>For SSH sessions, RSSH works with your existing SSH server.
+                        Command blocks work locally without installing a shell extension on the server.
+                        Docker and Kubernetes discovery uses your local Docker and kubectl contexts.</p></div>
+                </details>
+                <details class="faq">
+                    <summary>Can I connect to Amazon EC2 with AWS Systems Manager?</summary>
+                    <div class="faq-a"><p>Yes. Add <strong>AWS SSM (Native)</strong> as a discovery source,
+                        sign in to AWS in your browser and save the source. Select an EC2 instance
+                        configured for Session Manager to open a shell. The native connection works
+                        without the AWS CLI.</p></div>
+                </details>
+                <details class="faq">
+                    <summary>Can Codex or Claude Code use an existing SSH session?</summary>
+                    <div class="faq-a"><p>Yes. On macOS, Windows and Linux, start <strong>Local agent (MCP)</strong>
+                        in the AI settings. Add the connection details to your agent’s
+                        Model Context Protocol (MCP) configuration. RSSH asks before giving the agent
+                        control of the terminal and keeps a history of its commands.</p></div>
                 </details>
                 <details class="faq">
                     <summary>Which platforms are supported?</summary>
@@ -1573,9 +1589,10 @@
                 </details>
                 <details class="faq">
                     <summary>Does the AI send my terminal output anywhere?</summary>
-                    <div class="faq-a"><p>AI diagnose reads the current session and proposes commands —
-                        nothing runs without your approval. Sensitive output is redacted locally before a
-                        request leaves your machine, and you bring your own provider and key.</p></div>
+                    <div class="faq-a"><p>When you use the built-in AI assistant, RSSH sends relevant
+                        terminal output to the model provider you configure. RSSH applies redaction
+                        locally before sending the request. You can review proposed commands or
+                        enable automatic approval for selected tools.</p></div>
                 </details>
                 <details class="faq">
                     <summary>Why both a GUI and a CLI?</summary>
