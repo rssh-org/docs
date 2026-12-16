@@ -100,4 +100,4 @@ JetBrains integration. The [RSSH CLI help](https://github.com/rssh-org/rssh/blob
 explains how to select a window. If you restart the service, remove the old
 registration and repeat step 2 to pick up the new URL and token.
 
-[Watch Codex investigate a login failure with RSSH](/#mcp) · [Download RSSH](/#download)
+[Watch Codex investigate a login failure with RSSH](/#mcp) · [Download RSSH](/#download) · [RSSH on Glama](https://glama.ai/mcp/servers/rssh-org/rssh)
