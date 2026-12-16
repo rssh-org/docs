@@ -1408,6 +1408,9 @@
                             and connect it to live RSSH sessions over MCP. Review commands and execution history
                             in RSSH, and take back control at any time.</p>
                         <p class="feat-note rv">Available on macOS, Windows and Linux.</p>
+                        <div class="feat-links rv">
+                            <a href="codex-ssh-mcp.html">Connect Codex CLI to an SSH session</a>
+                        </div>
                     </div>
                     <figure class="rv" data-scene="mcp"
                         aria-label="Demo: Codex investigates a login failure through an existing RSSH session; the user approves access and a remote log command in RSSH, and Codex receives the result"></figure>
@@ -1505,7 +1508,8 @@
                         <h3>Import OpenSSH, Xshell or Tabby profiles</h3>
                         <p>Use the <a href="https://rssh-org.github.io/migrate/">RSSH migration tool</a> to convert
                             <code>~/.ssh/config</code>, Xshell sessions or a Tabby config to JSON.
-                            Then choose <strong>Import</strong> in the RSSH connection list.</p>
+                            Then choose <strong>Import</strong> in the RSSH connection list.
+                            <a href="import-ssh-config-proxyjump.html">See a ProxyJump example</a>.</p>
                     </div>
                 </div>
                 <div class="feature rv">
@@ -1604,6 +1608,11 @@
             </div>
             <p class="faq-note rv">Something else on your mind?
                 <a href="https://github.com/rssh-org/rssh/issues" target="_blank" rel="noopener">Open an issue on GitHub</a> — every one gets read.</p>
+            <nav class="notes rv" aria-label="Guides">
+                <span class="notes-cap">Guides</span>
+                <a href="codex-ssh-mcp.html">Use Codex CLI with an existing SSH session</a>
+                <a href="import-ssh-config-proxyjump.html">Import an OpenSSH config with ProxyJump</a>
+            </nav>
             <nav class="notes rv" aria-label="Design notes">
                 <span class="notes-cap">Design notes</span>
                 <a href="article_en.html">Why we built RSSH</a>
