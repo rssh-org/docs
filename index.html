@@ -1409,6 +1409,7 @@
                             in RSSH, and take back control at any time.</p>
                         <p class="feat-note rv">Available on macOS, Windows and Linux.</p>
                         <div class="feat-links rv">
+                            <a href="mcp-server.html">Ask your agent to use RSSH</a>
                             <a href="codex-ssh-mcp.html">Connect Codex CLI to an SSH session</a>
                         </div>
                     </div>
@@ -1573,10 +1574,10 @@
                 </details>
                 <details class="faq">
                     <summary>Can Codex or Claude Code use an existing SSH session?</summary>
-                    <div class="faq-a"><p>Yes. On macOS, Windows and Linux, start <strong>Local agent (MCP)</strong>
-                        in the AI settings. Add the connection details to your agent’s
-                        Model Context Protocol (MCP) configuration. RSSH asks before giving the agent
-                        control of the terminal and keeps a history of its commands.</p></div>
+                    <div class="faq-a"><p>Yes. Install the CLI in <strong>Settings → CLI Tool</strong> and keep your SSH tab open.
+                        Ask your local agent to use <code>rssh</code> to check the remote host. If it can connect to MCP servers
+                        on demand, it can start the service and request access to the tab.
+                        <a href="mcp-server.html">See an example and manual setup instructions</a>.</p></div>
                 </details>
                 <details class="faq">
                     <summary>Which platforms are supported?</summary>
@@ -1610,6 +1611,7 @@
                 <a href="https://github.com/rssh-org/rssh/issues" target="_blank" rel="noopener">Open an issue on GitHub</a> — every one gets read.</p>
             <nav class="notes rv" aria-label="Guides">
                 <span class="notes-cap">Guides</span>
+                <a href="mcp-server.html">Let a local AI agent use an SSH session over MCP</a>
                 <a href="codex-ssh-mcp.html">Use Codex CLI with an existing SSH session</a>
                 <a href="import-ssh-config-proxyjump.html">Import an OpenSSH config with ProxyJump</a>
             </nav>
@@ -1623,6 +1625,7 @@
             <nav class="notes rv" lang="zh-CN" aria-label="中文文章">
                 <span class="notes-cap">中文文章</span>
                 <a href="article_zh.html">为什么做 RSSH</a>
+                <a href="mcp-server-zh.html">让本地 Agent 通过 MCP 使用 SSH 会话</a>
                 <a href="article_ai_zh.html">SSH 排障助手</a>
                 <a href="article_blocks_zh.html">命令块</a>
                 <a href="article_structured_zh.html">结构化输出</a>

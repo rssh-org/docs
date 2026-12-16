@@ -11,6 +11,9 @@ seo: {type: Article}
 
 # Connect Codex CLI to an existing SSH session over MCP
 
+If your agent can connect to MCP servers on demand, [ask it to use RSSH directly](https://rssh.ofcoder.com/mcp-server.html).
+This guide shows how to register the server manually in Codex CLI.
+
 Which Linux build should you test on a remote machine? If you run `uname -m` in
 your local terminal, you get your own machine’s architecture. Here you’ll ask
 Codex CLI to run that one command in an SSH tab you already have open in RSSH.

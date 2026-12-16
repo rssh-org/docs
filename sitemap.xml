@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://rssh.ofcoder.com/</loc></url>
   <url><loc>https://rssh.ofcoder.com/plugins.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/mcp-server.html</loc></url>
+  <url><loc>https://rssh.ofcoder.com/mcp-server-zh.html</loc></url>
   <url><loc>https://rssh.ofcoder.com/codex-ssh-mcp.html</loc></url>
   <url><loc>https://rssh.ofcoder.com/import-ssh-config-proxyjump.html</loc></url>
   <url><loc>https://rssh.ofcoder.com/privacy-policy.html</loc></url>
