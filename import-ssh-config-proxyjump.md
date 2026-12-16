@@ -3,7 +3,7 @@ layout: article
 guide: true
 lang: en
 locale: en_US
-title: Import an OpenSSH config with ProxyJump into RSSH
+title: Import an OpenSSH config with ProxyJump
 description: Convert SSH aliases to RSSH profiles, check the jump host and port in the JSON preview, then import the profiles without copying private keys.
 image: /og-card.png
 seo: {type: Article}
